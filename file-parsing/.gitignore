@@ -1,0 +1,5 @@
+# Local build and test artifacts
+/transaction-import
+/transaction-tests
+*.o
+*.d
